@@ -1,0 +1,6 @@
+{
+  "name": "Build4Real Python stdlib CI",
+  "description": "Run standard-library unittest checks on public Python projects without credentials or paid tools. Review and customize before use.",
+  "iconName": "octicon workflow",
+  "categories": ["Python"]
+}

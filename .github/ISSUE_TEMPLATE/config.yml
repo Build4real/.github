@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Build4Real community workspace
+    url: https://build4real.github.io/
+    about: Browse community projects and opportunities.
+  - name: Security disclosure guidance
+    url: https://github.com/Build4real/.github/blob/main/SECURITY.md
+    about: Learn how to report a vulnerability privately.

@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a reproducible problem (not a vulnerability)
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: Do not post secrets or vulnerability details. See the repository Security policy for private reporting.
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit and environment
+      description: OS, runtime and package version, as applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Exact steps using sanitized, synthetic or public data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed result
+      description: Sanitized output and relevant failure evidence.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I checked for duplicate issues or PRs.
+          required: true
+        - label: I did not include any private data, credentials or security vulnerability details.
+          required: true

@@ -1,0 +1,57 @@
+name: Resource or opportunity listing
+description: Suggest a verified resource, tool, student offer, or hackathon
+title: "[Resource]: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source URL
+      description: Primary source, no referral codes or private links.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Type
+      options:
+        - OSI-licensed open source
+        - Free tier / public educational resource
+        - Student-only benefit
+        - Limited trial / credits
+        - Hackathon / event
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: Why useful and how to get started
+      description: Include license, access limits, signup requirements and free/local alternative if relevant.
+    validations:
+      required: true
+  - type: input
+    id: checked
+    attributes:
+      label: Source checked date (YYYY-MM-DD)
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Deadline, expiry or availability note
+      description: Exact timezone when known. Say unknown if unverified.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Verification
+      options:
+        - label: I verified the official source and did not misrepresent eligibility or cost.
+          required: true

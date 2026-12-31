@@ -1,0 +1,57 @@
+name: Propose a build
+description: Pitch a practical community project or improvement
+title: "[Project]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and intended users
+      description: Who benefits, and what would a useful result change?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: First milestone and non-goals
+      description: Keep the first milestone small enough to demo.
+    validations:
+      required: true
+  - type: textarea
+    id: tests
+    attributes:
+      label: Measurable acceptance checks
+      description: What commands, tests or demo steps will prove the milestone works?
+    validations:
+      required: true
+  - type: textarea
+    id: stack
+    attributes:
+      label: Open-source stack and free/local path
+      description: Note license/hosting/eligibility constraints and realistic cost limits.
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data source and usage rights
+      description: Synthetic data preferred. Link official public sources and licenses; do not attach private data.
+    validations:
+      required: true
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Intended experience level
+      options:
+        - Beginner
+        - Intermediate
+        - Advanced
+        - Unsure
+    validations:
+      required: true
+  - type: checkboxes
+    id: approval
+    attributes:
+      label: Submission checks
+      options:
+        - label: This is publicly shareable and I understand maintainers must review before it is accepted.
+          required: true
