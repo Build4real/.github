@@ -14,7 +14,7 @@ Welcome! Experience levels, geography and formal credentials do not determine wh
 - Reproducible bug or concrete user problem; acceptance tests agreed for feature work.
 - Narrow reviewable diff, license-compatible contributions, no copied third-party proprietary code.
 - Tests for behavior, failure and edge cases; relevant documentation and accessibility when applicable.
-- Public fixtures are synthetic or demonstrably licensed and anonymized. Do not ask for sensitive data.
+- Public fixtures are synthetic; non-personal public references must have compatible licensing. Do not ask for sensitive data.
 - All required checks pass; environment gaps and limitations clearly reported.
 - One human accountable for understanding the work and responding to questions.
 
@@ -27,3 +27,7 @@ AI can help investigate, prototype, test, and improve this community's code. A h
 Read [the project intake and triage guide](governance/OPERATING_GUIDE.md). Provide a problem, intended users, measurable deliverables, license/data availability and suggested skills. Do not publish confidential organization details, real customer records, restricted government information, private contact details or security findings. Do not post paid/free offers as guaranteed unless independently verified. Link to primary sources and include the checked date.
 
 By contributing you agree to the project's license. See [licensing guidance](governance/LICENSING.md) and [community standards](CODE_OF_CONDUCT.md).
+
+## Privacy gate
+
+Active contributions are 18+ only. Read [privacy and safe participation](PRIVACY.md). Use synthetic fixtures only; do not submit real government records, personal contact details, CVs, or private data. Additional collection and new integrations require owner/privacy approval before deployment.

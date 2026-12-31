@@ -20,3 +20,5 @@ For an issue involving conduct, use GitHub's private [abuse reporting route](htt
 Maintainers will assess reports discreetly, avoid conflicts of interest, and may warn, hide/remove content, restrict participation or block accounts. They will not publish identifying information without consent unless necessary for safety or required law. A person subject to moderation can request review through another available maintainer; do not retaliate against people reporting in good faith.
 
 These standards apply to organization repositories, discussions, project boards and associated community interactions.
+
+Respect [privacy](PRIVACY.md): no personal records, doxxing, private contact details or requests for identity/age documents. Do not post identifying grievance evidence in public.

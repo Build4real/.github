@@ -30,7 +30,7 @@ Suggested *labels* to create in each repo: `type:bug`, `type:project`, `type:cha
 
 ## Organization and public-sector proposals
 
-Representatives should share only facts and sanitized problem statements they have authority to make public. Use synthetic/public test datasets and disclose source licenses. Do not post procurement-sensitive details, personal data, account credentials, employee/customer records or protected operational details. Do not promise deployment in regulated settings. A demo is not a production or official government service. Human maintainer review is required before a challenge is made ready.
+Representatives should share only facts and sanitized problem statements they have authority to make public. Use synthetic test datasets and non-personal public references and disclose source licenses. Do not post procurement-sensitive details, personal data, account credentials, employee/customer records or protected operational details. Do not promise deployment in regulated settings. A demo is not a production or official government service. Human maintainer review is required before a challenge is made ready.
 
 ## Catalog curation
 
@@ -39,3 +39,7 @@ A resource is not the same as free software. Distinguish OSI-licensed software, 
 ## Maintainer responsibility
 
 Maintainers review contributor scope, verify test results and permissions, enforce code of conduct and licenses, and approve changes before merge. No single automation has authority to approve its own changes. Require a second human for consequential deployments, permissions, security decisions and broad configuration changes. If only one maintainer exists, pause merges that require independent review until another trusted maintainer can review.
+
+## Privacy release gate
+
+Reject content with personal, real government or confidential data. All active submitters must be 18+ and authorized to represent any named organization. Do not request age documents. Apply the [public privacy policy](../PRIVACY.md) and [Indian privacy readiness checklist](INDIA_PRIVACY_READINESS.md) before approving a new feature involving personal data. Keep such features blocked until owner and legal review plus private reporting and operational controls are in place.

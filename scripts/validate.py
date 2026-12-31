@@ -20,10 +20,12 @@ for path in forms:
             assert field["attributes"]["label"]
         if field["type"] == "checkboxes":
             assert any(option.get("required") for option in field["attributes"]["options"])
+    assert any("PUBLIC" in field["attributes"].get("value", "") for field in form["body"])
+    assert any(option.get("required") and "18 or older" in option["label"] for field in form["body"] if field["type"] == "checkboxes" for option in field["attributes"]["options"])
     assert len(ids) == len(set(ids))
     print(f"OK form {path.name}: {len(ids)} fields")
 config = yaml.safe_load((root / ".github/ISSUE_TEMPLATE/config.yml").read_text())
-assert config["blank_issues_enabled"] and len(config["contact_links"]) == 2
+assert config["blank_issues_enabled"] is False and len(config["contact_links"]) == 3
 workflow = yaml.safe_load((root / "workflow-templates/python-ci.yml").read_text())
 events = workflow.get("on", workflow.get(True))
 assert set(events) == {"push", "pull_request"}

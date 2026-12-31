@@ -2,6 +2,9 @@ name: Resource or opportunity listing
 description: Suggest a verified resource, tool, student offer, or hackathon
 title: "[Resource]: "
 body:
+  - type: markdown
+    attributes:
+      value: "This issue is PUBLIC and may be copied or indexed. Only adults (18+) may submit; use synthetic fixtures and non-personal public references. Never post personal/contact details, IDs, resumes, logs, secrets, confidential or real government records. See [privacy policy](https://github.com/Build4real/.github/blob/main/PRIVACY.md)."
   - type: input
     id: name
     attributes:
@@ -53,5 +56,7 @@ body:
     attributes:
       label: Verification
       options:
+        - label: I am 18 or older and confirm this submission is safe to publish without personal or confidential data.
+          required: true
         - label: I verified the official source and did not misrepresent eligibility or cost.
           required: true

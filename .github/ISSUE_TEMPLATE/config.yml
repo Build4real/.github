@@ -1,4 +1,4 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
   - name: Build4Real community workspace
     url: https://build4real.github.io/
@@ -6,3 +6,6 @@ contact_links:
   - name: Security disclosure guidance
     url: https://github.com/Build4real/.github/blob/main/SECURITY.md
     about: Learn how to report a vulnerability privately.
+  - name: Privacy and safe participation
+    url: https://github.com/Build4real/.github/blob/main/PRIVACY.md
+    about: Public submissions only; never post identifying or confidential privacy reports.

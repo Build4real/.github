@@ -4,6 +4,9 @@ title: "[Bug]: "
 body:
   - type: markdown
     attributes:
+      value: "This issue is PUBLIC and may be copied or indexed. Only adults (18+) may submit; use synthetic fixtures and non-personal public references. Never post personal/contact details, IDs, resumes, logs, secrets, confidential or real government records. See [privacy policy](https://github.com/Build4real/.github/blob/main/PRIVACY.md)."
+  - type: markdown
+    attributes:
       value: Do not post secrets or vulnerability details. See the repository Security policy for private reporting.
   - type: input
     id: version
@@ -16,7 +19,7 @@ body:
     id: repro
     attributes:
       label: Minimal reproduction
-      description: Exact steps using sanitized, synthetic or public data.
+      description: Exact steps using synthetic fixtures or non-personal public references.
     validations:
       required: true
   - type: textarea
@@ -37,6 +40,8 @@ body:
     attributes:
       label: Submission checks
       options:
+        - label: I am 18 or older and confirm this submission is safe to publish without personal or confidential data.
+          required: true
         - label: I checked for duplicate issues or PRs.
           required: true
         - label: I did not include any private data, credentials or security vulnerability details.

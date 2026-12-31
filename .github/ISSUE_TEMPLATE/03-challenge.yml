@@ -4,6 +4,9 @@ title: "[Challenge]: "
 body:
   - type: markdown
     attributes:
+      value: "This issue is PUBLIC and may be copied or indexed. Only adults (18+) may submit; use synthetic fixtures and non-personal public references. Never post personal/contact details, IDs, resumes, logs, secrets, confidential or real government records. See [privacy policy](https://github.com/Build4real/.github/blob/main/PRIVACY.md)."
+  - type: markdown
+    attributes:
       value: "Public issue: never post restricted organizational records, private customer or employee information, procurement-sensitive details, credentials, or confidential documents. Submissions are not automatically accepted or endorsed."
   - type: input
     id: organization
@@ -36,7 +39,7 @@ body:
     id: data
     attributes:
       label: Approved data, license and safety constraints
-      description: Use synthetic or openly licensed data. Explain limitations, not restricted details.
+      description: Use synthetic fixtures only and cite licensed non-personal references. Explain limitations, not restricted details.
     validations:
       required: true
   - type: textarea
@@ -51,6 +54,8 @@ body:
     attributes:
       label: Authority and sharing checks
       options:
+        - label: I am 18 or older and confirm this submission is safe to publish without personal or confidential data.
+          required: true
         - label: I am authorized to submit this public problem and to use the named organization's identity in this proposal.
           required: true
         - label: I have not included private or sensitive data, confidential material or unverified promises.

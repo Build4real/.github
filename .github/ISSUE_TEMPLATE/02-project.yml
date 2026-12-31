@@ -2,6 +2,9 @@ name: Propose a build
 description: Pitch a practical community project or improvement
 title: "[Project]: "
 body:
+  - type: markdown
+    attributes:
+      value: "This issue is PUBLIC and may be copied or indexed. Only adults (18+) may submit; use synthetic fixtures and non-personal public references. Never post personal/contact details, IDs, resumes, logs, secrets, confidential or real government records. See [privacy policy](https://github.com/Build4real/.github/blob/main/PRIVACY.md)."
   - type: textarea
     id: problem
     attributes:
@@ -34,7 +37,7 @@ body:
     id: data
     attributes:
       label: Data source and usage rights
-      description: Synthetic data preferred. Link official public sources and licenses; do not attach private data.
+      description: Use synthetic fixtures only. Link official non-personal public references and licenses; no private or government records.
     validations:
       required: true
   - type: dropdown
@@ -53,5 +56,7 @@ body:
     attributes:
       label: Submission checks
       options:
+        - label: I am 18 or older and confirm this submission is safe to publish without personal or confidential data.
+          required: true
         - label: This is publicly shareable and I understand maintainers must review before it is accepted.
           required: true

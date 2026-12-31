@@ -12,3 +12,5 @@ This public special repository supplies community policy, contributor defaults, 
 GitHub can inherit supported community health files from a public `.github` repository when a project has no local equivalent; local templates take precedence. Workflows, CODEOWNERS, Dependabot configuration and protections must be configured in each target repository. Workflow templates in this repository are suggestions, not activated workflows.
 
 This repository is MIT-licensed. Other repositories have their own licenses; nothing here changes an existing project's license.
+
+Privacy: read [our privacy policy](PRIVACY.md) and [Indian privacy readiness checklist](governance/INDIA_PRIVACY_READINESS.md). No additional personal-data intake until owner approval and a verified private channel.

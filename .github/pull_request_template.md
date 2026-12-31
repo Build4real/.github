@@ -27,3 +27,6 @@ Describe the observable result and what is deliberately out of scope.
 - [ ] No secrets, confidential data or unlicensed content are included.
 
 A draft or successful CI does not authorize merging; human review is required.
+
+- [ ] I am 18 or older; this public PR includes no personal, confidential or real government data and all fixtures are synthetic.
+- [ ] No new personal-data intake or tracking is enabled without owner/privacy approval.

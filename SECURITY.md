@@ -2,7 +2,7 @@
 
 ## Report privately
 
-For a suspected security vulnerability, use the repository's **Security → Advisories → Report a vulnerability** option when enabled. See [GitHub's private reporting guide](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately). If it is unavailable, open only a minimal issue asking maintainers for a private security contact. Do not include vulnerability details or an exploit in a public issue.
+For a suspected security vulnerability, use the repository's **Security → Advisories → Report a vulnerability** option when enabled. See [GitHub's private reporting guide](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately). If it is unavailable, do not submit a report publicly. Private reporting must be enabled and a verified contact established before any new security-sensitive deployment.
 
 Include the affected version or commit, a sanitized description, impact, a minimal reproduction with synthetic data, and suggested mitigation if available. Never include credentials, access tokens, authorization headers, secrets, copies of private logs, personal records, or real customer data. Do not test against production infrastructure, access other users' data, cause disruption, or make destructive changes. Keep investigation scoped to your own authorized test environment.
 
@@ -17,3 +17,7 @@ Check the repository's own release/support policy. Report issues against the lat
 - Review dependency changes and pin external CI actions to reviewed full commit SHAs.
 - Never put secret values in code, tests, workflow logs, issues, PRs, screenshots or artifacts.
 - If a secret leaks: revoke/rotate it immediately; removing the commit alone does not revoke access.
+
+## Privacy incidents
+
+Follow the [privacy policy](PRIVACY.md) and the [incident response checklist](governance/INDIA_PRIVACY_READINESS.md#incident-response). Do not put identifying evidence in a public report.
