@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title description">
+  <title id="title">Build4Real — commit to real impact</title>
+  <desc id="description">A dark developer workspace banner with a green glowing network of connected open-source project nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1523"/><stop offset="1" stop-color="#142a2c"/></linearGradient>
+    <pattern id="grid" width="29" height="29" patternUnits="userSpaceOnUse"><path d="M29 0H0V29" fill="none" stroke="#86a7ba" stroke-opacity=".09"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#41dca4" stop-opacity=".22"/><stop offset="1" stop-color="#41dca4" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1120" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1120" height="300" rx="18" fill="url(#grid)"/>
+  <ellipse cx="874" cy="154" rx="260" ry="138" fill="url(#glow)"/>
+  <g fill="none" stroke="#4adea6" stroke-width="2" stroke-opacity=".66"><path d="M810 145 L910 70 1028 120 953 239 810 145 720 227M810 145 L730 59M910 70 L953 239M1028 120 L810 145"/><path stroke-dasharray="4 6" d="M730 59 L1028 120 720 227 953 239"/></g>
+  <g fill="#122c31" stroke="#6dffbb" stroke-width="2"><rect x="790" y="125" width="40" height="40" rx="9"/><circle cx="910" cy="70" r="13"/><circle cx="1028" cy="120" r="13"/><circle cx="953" cy="239" r="13"/><circle cx="720" cy="227" r="13"/><circle cx="730" cy="59" r="10"/></g>
+  <g fill="#d7ffed" font-family="ui-monospace, monospace" font-size="13" font-weight="600"><text x="795" y="151">&lt;/&gt;</text><text x="884" y="47">MCP</text><text x="989" y="94">SKILLS</text><text x="967" y="264">SHIP</text><text x="654" y="253">REVIEW</text></g>
+  <g font-family="system-ui, sans-serif"><text x="54" y="61" font-size="15" fill="#6dffbb" font-weight="700" letter-spacing="3">OPEN SOURCE • BUILD IN PUBLIC</text><text x="50" y="130" font-size="62" font-weight="800" fill="#f1f6fa" letter-spacing="-3">Build4Real<tspan fill="#6dffbb">.</tspan></text><text x="54" y="176" font-size="28" fill="#e0edf2" font-weight="600">Commit to real impact.</text><text x="54" y="214" font-size="19" fill="#a5b9c4">Learn, build, collaborate, ship.</text><rect x="54" y="237" width="236" height="29" rx="6" fill="#1d423b"/><text x="65" y="257" fill="#afffce" font-size="12" font-weight="700" letter-spacing="1">MIT • FREE • LOCAL FIRST</text></g>
+</svg>

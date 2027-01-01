@@ -34,6 +34,10 @@ assert not any("secrets." in str(step) for step in workflow["jobs"]["unit-tests"
 action = workflow["jobs"]["unit-tests"]["steps"][0]
 assert re.fullmatch(r"actions/checkout@[a-f0-9]{40}", action["uses"])
 assert action["with"]["persist-credentials"] is False
+job = workflow["jobs"]["unit-tests"]
+assert job["strategy"]["matrix"]["python"] == ["3.12", "3.15"]
+assert re.fullmatch(r"actions/setup-python@[a-f0-9]{40}", job["steps"][1]["uses"])
+assert job["steps"][1]["with"]["python-version"] == "${{ matrix.python }}"
 props = json.loads((root / "workflow-templates/python-ci.properties.json").read_text())
 assert props["categories"] == ["Python"]
 print("OK config and CI template structure")
